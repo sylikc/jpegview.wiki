@@ -23,8 +23,8 @@ This is a summary of the status of JPEGView localization
 | [strings_sv.txt](https://github.com/sylikc/jpegview/blob/master/src/JPEGView/Config/strings_sv.txt) | sv | Swedish | 425 |   51 | 374 |  88% |
 | [strings_uk.txt](https://github.com/sylikc/jpegview/blob/master/src/JPEGView/Config/strings_uk.txt) | uk | Ukrainian | 425 |   58 | 367 |  86% |
 | [strings_zh-tw.txt](https://github.com/sylikc/jpegview/blob/master/src/JPEGView/Config/strings_zh-tw.txt) | zh-tw | Chinese (Taiwan) | 425 |   67 | 358 |  84% |
-| [strings_zh.txt](https://github.com/sylikc/jpegview/blob/master/src/JPEGView/Config/strings_zh.txt) | zh | Chinese (Simplified) | 425 |    1 | 424 | 100% |
+| [strings_zh.txt](https://github.com/sylikc/jpegview/blob/master/src/JPEGView/Config/strings_zh.txt) | zh | Chinese (Simplified) | 425 |    0 | 425 | 100% |
 
-Overall Summary: Missing/Done/Total = 1384 / 7116 / 8500 = 84%
+Overall Summary: Missing/Done/Total = 1383 / 7117 / 8500 = 84%
 
-Last Updated: 2023-02-12T04:49:54.803176+00:00
+Last Updated: 2023-02-12T11:53:10.768331+00:00
