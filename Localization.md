@@ -13,8 +13,8 @@ This is a summary of the status of JPEGView localization
 | [strings_eu.txt](https://github.com/sylikc/jpegview/blob/master/src/JPEGView/Config/strings_eu.txt) | eu | Basque | 427 |   37 | 390 |  91% |
 | [strings_fr.txt](https://github.com/sylikc/jpegview/blob/master/src/JPEGView/Config/strings_fr.txt) | fr | French | 427 |    2 | 425 | 100% |
 | [strings_it.txt](https://github.com/sylikc/jpegview/blob/master/src/JPEGView/Config/strings_it.txt) | it | Italian | 427 |   53 | 374 |  88% |
-| [strings_ja.txt](https://github.com/sylikc/jpegview/blob/master/src/JPEGView/Config/strings_ja.txt) | ja | Japanese | 427 |    2 | 425 | 100% |
-| [strings_kr.txt](https://github.com/sylikc/jpegview/blob/master/src/JPEGView/Config/strings_kr.txt) | kr | Korean | 427 |  203 | 224 |  52% |
+| [strings_ja.txt](https://github.com/sylikc/jpegview/blob/master/src/JPEGView/Config/strings_ja.txt) | ja | Japanese | 427 |    0 | 427 | 100% |
+| [strings_ko.txt](https://github.com/sylikc/jpegview/blob/master/src/JPEGView/Config/strings_ko.txt) | ko | Korean | 427 |    0 | 427 | 100% |
 | [strings_pl.txt](https://github.com/sylikc/jpegview/blob/master/src/JPEGView/Config/strings_pl.txt) | pl | Polish | 427 |   47 | 380 |  89% |
 | [strings_pt-br.txt](https://github.com/sylikc/jpegview/blob/master/src/JPEGView/Config/strings_pt-br.txt) | pt-br | Portuguese (Brazilian) | 427 |   51 | 376 |  88% |
 | [strings_pt.txt](https://github.com/sylikc/jpegview/blob/master/src/JPEGView/Config/strings_pt.txt) | pt | Portuguese | 427 |   46 | 381 |  89% |
@@ -25,6 +25,6 @@ This is a summary of the status of JPEGView localization
 | [strings_zh-tw.txt](https://github.com/sylikc/jpegview/blob/master/src/JPEGView/Config/strings_zh-tw.txt) | zh-tw | Chinese (Taiwan) | 427 |   69 | 358 |  84% |
 | [strings_zh.txt](https://github.com/sylikc/jpegview/blob/master/src/JPEGView/Config/strings_zh.txt) | zh | Chinese (Simplified) | 427 |    2 | 425 | 100% |
 
-Overall Summary: Missing/Done/Total = 1423 / 7117 / 8540 = 83%
+Overall Summary: Missing/Done/Total = 1218 / 7322 / 8540 = 86%
 
-Last Updated: 2023-02-24T18:21:43.329607+00:00
+Last Updated: 2023-03-05T14:42:19.439075+00:00
