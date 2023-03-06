@@ -11,7 +11,7 @@ This is a summary of the status of JPEGView localization
 | [strings_es-ar.txt](https://github.com/sylikc/jpegview/blob/master/src/JPEGView/Config/strings_es-ar.txt) | es-ar | Spanish (Argentina) | 427 |  172 | 255 |  60% |
 | [strings_es.txt](https://github.com/sylikc/jpegview/blob/master/src/JPEGView/Config/strings_es.txt) | es | Spanish | 427 |   41 | 386 |  90% |
 | [strings_eu.txt](https://github.com/sylikc/jpegview/blob/master/src/JPEGView/Config/strings_eu.txt) | eu | Basque | 427 |   37 | 390 |  91% |
-| [strings_fr.txt](https://github.com/sylikc/jpegview/blob/master/src/JPEGView/Config/strings_fr.txt) | fr | French | 427 |    2 | 425 | 100% |
+| [strings_fr.txt](https://github.com/sylikc/jpegview/blob/master/src/JPEGView/Config/strings_fr.txt) | fr | French | 427 |    0 | 427 | 100% |
 | [strings_it.txt](https://github.com/sylikc/jpegview/blob/master/src/JPEGView/Config/strings_it.txt) | it | Italian | 427 |   53 | 374 |  88% |
 | [strings_ja.txt](https://github.com/sylikc/jpegview/blob/master/src/JPEGView/Config/strings_ja.txt) | ja | Japanese | 427 |    0 | 427 | 100% |
 | [strings_ko.txt](https://github.com/sylikc/jpegview/blob/master/src/JPEGView/Config/strings_ko.txt) | ko | Korean | 427 |    0 | 427 | 100% |
@@ -19,12 +19,12 @@ This is a summary of the status of JPEGView localization
 | [strings_pt-br.txt](https://github.com/sylikc/jpegview/blob/master/src/JPEGView/Config/strings_pt-br.txt) | pt-br | Portuguese (Brazilian) | 427 |   51 | 376 |  88% |
 | [strings_pt.txt](https://github.com/sylikc/jpegview/blob/master/src/JPEGView/Config/strings_pt.txt) | pt | Portuguese | 427 |   46 | 381 |  89% |
 | [strings_ro.txt](https://github.com/sylikc/jpegview/blob/master/src/JPEGView/Config/strings_ro.txt) | ro | Romanian | 427 |  153 | 274 |  64% |
-| [strings_ru.txt](https://github.com/sylikc/jpegview/blob/master/src/JPEGView/Config/strings_ru.txt) | ru | Russian | 427 |    2 | 425 | 100% |
+| [strings_ru.txt](https://github.com/sylikc/jpegview/blob/master/src/JPEGView/Config/strings_ru.txt) | ru | Russian | 427 |    0 | 427 | 100% |
 | [strings_sv.txt](https://github.com/sylikc/jpegview/blob/master/src/JPEGView/Config/strings_sv.txt) | sv | Swedish | 427 |   53 | 374 |  88% |
 | [strings_uk.txt](https://github.com/sylikc/jpegview/blob/master/src/JPEGView/Config/strings_uk.txt) | uk | Ukrainian | 427 |   60 | 367 |  86% |
 | [strings_zh-tw.txt](https://github.com/sylikc/jpegview/blob/master/src/JPEGView/Config/strings_zh-tw.txt) | zh-tw | Chinese (Taiwan) | 427 |   69 | 358 |  84% |
 | [strings_zh.txt](https://github.com/sylikc/jpegview/blob/master/src/JPEGView/Config/strings_zh.txt) | zh | Chinese (Simplified) | 427 |    2 | 425 | 100% |
 
-Overall Summary: Missing/Done/Total = 1218 / 7322 / 8540 = 86%
+Overall Summary: Missing/Done/Total = 1214 / 7326 / 8540 = 86%
 
-Last Updated: 2023-03-05T14:42:19.439075+00:00
+Last Updated: 2023-03-06T19:00:43.463309+00:00
