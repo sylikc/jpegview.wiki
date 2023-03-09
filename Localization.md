@@ -1,3 +1,7 @@
+# Reference strings
+
+For translators adding new languages, please see the reference [strings.txt](https://github.com/sylikc/jpegview/blob/master/src/JPEGView/Config/strings.txt) to start.  When complete, issue a PR or attach a file to an issue.  I'll definitely make sure effort is credited to you!
+
 # Localization Status
 
 This is a summary of the status of JPEGView localization
