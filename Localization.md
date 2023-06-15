@@ -9,6 +9,7 @@ This is a summary of the status of JPEGView localization
 | File        | [Code](https://en.wikipedia.org/wiki/List_of_ISO_639-1_codes) | [Country](https://en.wikipedia.org/wiki/List_of_ISO_3166_country_codes) | Language | Total | Missing | Done | % Done |
 | ----------- | ---- | ------- | -------- | -----:| -------:| ----:| ------:|
 | [strings_be.txt](https://github.com/sylikc/jpegview/blob/master/src/JPEGView/Config/strings_be.txt) | be |    | Belarusian | 427 |  158 | 269 |  63% |
+| [strings_bg.txt](https://github.com/sylikc/jpegview/blob/master/src/JPEGView/Config/strings_bg.txt) | bg |    | Bulgarian | 427 |    0 | 427 | 100% |
 | [strings_cs.txt](https://github.com/sylikc/jpegview/blob/master/src/JPEGView/Config/strings_cs.txt) | cs |    | Czech | 427 |  110 | 317 |  74% |
 | [strings_de.txt](https://github.com/sylikc/jpegview/blob/master/src/JPEGView/Config/strings_de.txt) | de |    | German | 427 |   45 | 382 |  89% |
 | [strings_el.txt](https://github.com/sylikc/jpegview/blob/master/src/JPEGView/Config/strings_el.txt) | el |    | Greek, Modern | 427 |    0 | 427 | 100% |
@@ -21,7 +22,7 @@ This is a summary of the status of JPEGView localization
 | [strings_it.txt](https://github.com/sylikc/jpegview/blob/master/src/JPEGView/Config/strings_it.txt) | it |    | Italian | 427 |   53 | 374 |  88% |
 | [strings_ja.txt](https://github.com/sylikc/jpegview/blob/master/src/JPEGView/Config/strings_ja.txt) | ja |    | Japanese (日本語) | 427 |    0 | 427 | 100% |
 | [strings_ko.txt](https://github.com/sylikc/jpegview/blob/master/src/JPEGView/Config/strings_ko.txt) | ko |    | Korean (한국어) | 427 |    0 | 427 | 100% |
-| [strings_pl.txt](https://github.com/sylikc/jpegview/blob/master/src/JPEGView/Config/strings_pl.txt) | pl |    | Polish | 427 |    2 | 425 | 100% |
+| [strings_pl.txt](https://github.com/sylikc/jpegview/blob/master/src/JPEGView/Config/strings_pl.txt) | pl |    | Polish | 427 |    0 | 427 | 100% |
 | [strings_pt-br.txt](https://github.com/sylikc/jpegview/blob/master/src/JPEGView/Config/strings_pt-br.txt) | pt | br | Portuguese (Brazilian) | 427 |   51 | 376 |  88% |
 | [strings_pt.txt](https://github.com/sylikc/jpegview/blob/master/src/JPEGView/Config/strings_pt.txt) | pt |    | Portuguese | 427 |   46 | 381 |  89% |
 | [strings_ro.txt](https://github.com/sylikc/jpegview/blob/master/src/JPEGView/Config/strings_ro.txt) | ro |    | Romanian | 427 |  153 | 274 |  64% |
@@ -36,8 +37,8 @@ This is a summary of the status of JPEGView localization
 | [strings_zh-tw.txt](https://github.com/sylikc/jpegview/blob/master/src/JPEGView/Config/strings_zh-tw.txt) | zh | tw | Chinese, Traditional (繁體中文) | 427 |    2 | 425 | 100% |
 | [strings_zh.txt](https://github.com/sylikc/jpegview/blob/master/src/JPEGView/Config/strings_zh.txt) | zh |    | Chinese, Simplified (简体中文) | 427 |    2 | 425 | 100% |
 
-Overall Summary: Missing/Done/Total = 985 / 10544 / 11529 = 91%
+Overall Summary: Missing/Done/Total = 983 / 10973 / 11956 = 92%
 
-Total supported languages: 27
+Total supported languages: 28
 
-Last Updated: 2023-03-22T11:19:01.147095+00:00
+Last Updated: 2023-06-15T18:16:58.475676+00:00
